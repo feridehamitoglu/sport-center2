@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Powerfull Fitness</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-wrapper">
+
+      <!-- LOGO -->
+      <div class="logo">
+        <img src="images/logo.png" alt="Powerfull Logo">
+      </div>
+
+      <!-- MENU -->
+      <nav class="menu">
+        <a href="#home">Home</a>
+        <a href="#classes">Courses</a>
+        <a href="#trainer">Trainer</a>
+        <a href="#review">Review</a>
+        <a href="#contact" class="join-btn">JOIN US</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-overlay"></div>
+
+  <div class="container hero-content">
+    <span class="badge">POWERFULL</span>
+
+    <h1 class="hero-title">
+      Group<br>
+      Practice<br>
+      With Trainer
+    </h1>
+
+    <div class="hero-text-box">
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Ratione totam itaque odio nulla incidunt perferendis, placeat
+        eum aliquam?
+      </p>
+    </div>
+
+    <div class="hero-buttons">
+      <a href="#" class="btn primary">Sign Up</a>
+      <a href="#" class="btn outline">Details</a>
+    </div>
+  </div>
+</section>
+  <!-- STATS -->
+<section class="stats">
+  <div class="container stats-wrapper">
+
+    <div class="stat-box">
+      <h3>325</h3>
+      <p>Course</p>
+    </div>
+
+    <div class="stat-box">
+      <h3>405</h3>
+      <p>Work Out</p>
+    </div>
+
+    <div class="stat-box">
+      <h3>305</h3>
+      <p>Working Hour</p>
+    </div>
+
+    <div class="stat-box">
+      <h3>705</h3>
+      <p>Happy Client</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="classes" id="classes">
+
+  <div class="section-header">
+    <h2>OUR CLASSES</h2>
+    <span class="section-line"></span>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+      Fuga quod perspiciatis vero mollitia.
+    </p>
+  </div>
+
+  <!-- 🔴 BUTONLAR -->
+  <div class="class-buttons">
+    <button data-class="yoga" class="active">Yoga</button>
+    <button data-class="group">Group</button>
+    <button data-class="solo">Solo</button>
+    <button data-class="stretching">Stretching</button>
+  </div> <!-- ✅ EKSİK OLAN KAPATMA -->
+
+  <!-- 🔴 ALT İÇERİK -->
+  <div class="class-content">
+    <div class="class-text">
+      <h3 id="classTitle">Why are your Yoga?</h3>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Fuga quod perspiciatis vero mollitia temporibus placeat enim.
+      </p>
+
+      <h4>When comes Yoga your time?</h4>
+      <ul>
+        <li>Saturday-Sunday: 8:00am - 10:00am</li>
+        <li>Monday-Tuesday: 10:00am - 12:00pm</li>
+        <li>Wednesday-Friday: 3:00pm - 6:00pm</li>
+      </ul>
+    </div>
+
+    <div class="class-image">
+      <img id="classImage" src="images/yoga.jpg" alt="Yoga">
+    </div>
+  </div>
+
+</section>
+
+
+<section class="bmi">
+  <div class="container bmi-container">
+
+    <!-- SOL -->
+    <div class="bmi-left">
+      <h3>BMI Calculator</h3>
+
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Doloremque, quam quae qui veritatis ut enim placeat dolore.
+      </p>
+
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Ab a dignissimos, quia odio placeat.
+      </p>
+
+      <div class="bmi-inputs">
+        <div>
+          <input type="number" id="height">
+          <span>cm</span>
+        </div>
+        <div>
+          <input type="number" id="weight">
+          <span>kg</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SAĞ -->
+    <div class="bmi-right">
+      <div class="bmi-result">
+        <span id="bmiValue">0.00</span>
+        <small id="bmiText">—</small>
+      </div>
+
+      <div class="bmi-chart">
+        <img src="images/bmi-index.jpg" alt="BMI Chart">
+
+        <!-- OK -->
+        <span id="bmiArrow">▲</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- OUR BEST TRAINERS -->
+<section class="trainers" id="trainer">
+    <h2>OUR BEST TRAINERS</h2>
+    <div class="line"></div>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+  <div class="trainer-cards">
+    <div class="trainer-card">
+        <span class="hover-lines"></span>
+        <img src="images/trainer1.jpg" alt="Trainer 1">
+    </div>
+
+    <div class="trainer-card">
+        <span class="hover-lines"></span>
+        <img src="images/trainer2.jpg" alt="Trainer 2">
+    </div>
+
+    <div class="trainer-card">
+        <span class="hover-lines"></span>
+        <img src="images/trainer3.jpg" alt="Trainer 3">
+    </div>
+</div>
+</section>
+<!-- PURCHASE FROM US -->
+<section class="products">
+    <h2>PURCHASE FROM US</h2>
+    <div class="line"></div>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+    <div class="product-cards">
+        <div class="product-card">
+            <img src="images/purchase1.jpg" alt="5kg Kettlebell">
+            <h4>Kettlebell / 5kg</h4>
+            <p><span class="old-price">89,99</span> / 59,99</p>
+            <button onclick="addToCart()">Add To Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/purchase2.jpg" alt="">
+            <h4>Kettlebell / 5kg</h4>
+            <p><span class="old-price">89,99</span> / 59,99</p>
+            <button onclick="addToCart()">Add To Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/purchase3.jpg" alt="">
+            <h4>Kettlebell / 5kg</h4>
+            <p><span class="old-price">89,99</span> / 59,99</p>
+            <button onclick="addToCart()">Add To Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/purchase4.jpg" alt="">
+            <h4>Kettlebell / 5kg</h4>
+            <p><span class="old-price">89,99</span> / 59,99</p>
+            <button onclick="addToCart()">Add To Cart</button>
+        </div>
+    </div>
+</section>
+<!-- REVIEW CLIENT -->
+<section class="review-client" id="review">
+  <h2>REVIEW CLIENT</h2>
+  <span class="review-line"></span>
+
+  <p class="review-desc">
+    Lorem ipsum is not simply random text. It has roots in a piece of classical
+    at Hampden-Sydney College.
+  </p>
+
+  <div class="review-container">
+
+    <div class="review-card">
+      <div class="review-header">
+        <img src="images/client1.jpg" alt="">
+        <div>
+          <h4>Diet Expert</h4>
+          <span>CFO</span>
+        </div>
+      </div>
+
+      <div class="review-box">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Molitia, eos a velit, nulla saepe, expedita provident quisquam
+        neque fuga laboriosam facere ipsam!
+      </div>
+    </div>
+
+    <div class="review-card">
+      <div class="review-header">
+        <img src="images/client2.jpg" alt="">
+        <div>
+          <h4>Cardio Trainer</h4>
+          <span>CEO</span>
+        </div>
+      </div>
+
+      <div class="review-box">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Quos dolores voluptatem aliquid quidem quaerat asperiores
+        architecto ratione magni.
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- CONTACT US -->
+<section class="contact" id="contact">
+    <h2>CONTACT US</h2>
+    <div class="line"></div>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+    <div class="contact-container">
+        <div class="contact-info">
+            <p><strong>Mobile Number</strong><br>+135 773 2442</p>
+            <p><strong>Email Address</strong><br>demo@demo.com</p>
+
+            <h3>Make An Appointment</h3>
+            <form>
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Your Email">
+                <textarea placeholder="Your Message"></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </div>
+
+        <div class="contact-map">
+            <iframe 
+                title="Google Map"
+                src="https://www.google.com/maps?q=Miami&output=embed"
+                loading="lazy">
+            </iframe>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- LOGO -->
+    <img src="images/logo.png" alt="Powerfull Fitness Center Logo" class="footer-logo">
+
+    <!-- PARAGRAF -->
+    <p class="footer-desc">
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Alias ipsum, ex soluta itaque blanditiis neque sapiente ratione magnam non velit aut fugit assumenda animi amet numquam dolorum earum ea odit.
+    </p>
+
+    <!-- ALT LİNKLER -->
+    <nav class="footer-bottom">
+
+      <div class="footer-column">
+        <h4>Info</h4>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Classes</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Helpful Links</h4>
+        <ul>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Support</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+    </nav>
+
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
